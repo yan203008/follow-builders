@@ -1,27 +1,18 @@
 {
-  "generatedAt": "2026-11-28T15:17:05.338Z",
+  "generatedAt": "2026-11-29T15:19:14.894Z",
   "lookbackHours": 336,
   "podcasts": [
     {
       "source": "podcast",
       "name": "Latent Space",
-      "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
-      "guid": "01a21efa-24c7-73e6-9c0f-67c191aeb8ff",
-      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_the_ai_training_data_market_gabe_greenberg_g2i",
-      "publishedAt": "2026-11-27T22:19:18.000Z",
-      "description": "A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders turn into bigger... Full show notes and links"
-    },
-    {
-      "source": "podcast",
-      "name": "Latent Space",
-      "title": "Why Linear says Issue Tracking is Dead — Cristina Cordova, COO",
-      "guid": "01a1f60c-1b1f-7366-a794-20e0b0bcdc8a",
-      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_linear_says_issue_tracking_is_dead_cristina_cordova_coo",
-      "publishedAt": "2026-11-19T23:38:57.000Z",
-      "description": "Linear was founded to build a better issue tracker. Seven years and $134 million in funding later, its CEO Karri Saarinen published a post titled \"Issue tracking is dead.\" ( https://linear.app/next ) In this episode, we chat with Cristina Cordova ( htt... Full show notes and links"
+      "title": "⚡️Anthropic: Know Before You IPO — Tanay Jaipuria, Wing VC",
+      "guid": "youtube:wX8nDtGIfYA",
+      "url": "https://www.youtube.com/watch?v=wX8nDtGIfYA",
+      "publishedAt": "2026-11-18T20:00:20.000Z",
+      "description": "Watch the full show on YouTube: https://www.youtube.com/watch?v=wX8nDtGIfYA Full show notes and links"
     }
   ],
   "stats": {
-    "podcastEpisodes": 2
+    "podcastEpisodes": 1
   }
 }
