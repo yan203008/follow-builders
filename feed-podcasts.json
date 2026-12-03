@@ -1,18 +1,54 @@
 {
-  "generatedAt": "2026-12-02T01:46:40.615Z",
+  "generatedAt": "2026-12-03T06:42:36.995Z",
   "lookbackHours": 336,
   "podcasts": [
     {
       "source": "podcast",
       "name": "Latent Space",
-      "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
-      "guid": "01a22d9e-c7cb-7bc6-88d0-c2532495e98e",
-      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research",
-      "publishedAt": "2026-11-30T18:51:36.000Z",
-      "description": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky... Full show notes and links"
+      "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "guid": "01a239ac-d265-7df0-b662-80ddbf84da4e",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant",
+      "publishedAt": "2026-12-03T02:15:24.000Z",
+      "description": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the... Full show notes and links"
+    },
+    {
+      "source": "podcast",
+      "name": "Latent Space",
+      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero",
+      "guid": "01a23329-d529-7732-a524-03b750980c12",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero",
+      "publishedAt": "2026-12-01T20:18:12.000Z",
+      "description": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an... Full show notes and links"
+    },
+    {
+      "source": "podcast",
+      "name": "Training Data",
+      "title": "OpenAI’s Noam Brown: Why Game Theory Didn’t Lead to General Intelligence (Live at No Limit Finals)",
+      "guid": "fa4bc7f0-e514-11f1-8a20-23a2aece5414",
+      "url": "https://www.youtube.com/playlist?list=PLOhHNjZItNnMm5tdW61JpnyxeYH5NDDx8",
+      "publishedAt": "2026-11-24T10:00:00.000Z",
+      "description": "Noam Brown built the first AIs to beat top poker professionals, then concluded that game theory, the field his career was built on, was not the path to general intelligence. Recorded live at the Finals of No Limit, Sequoia’s pokerbot tournament, the OpenAI researcher describes his “crisis of faith”: game theory assumes everyone is rational, and the Diplomacy bots that won were the ones trained on human data to model how people actually behave in the messy real world. That sent him to OpenAI and the work that became o1, at a time when much of the field believed a bigger pre-trained model would solve everything. Noam explains why he asks every new model to build a pokerbot, where GPT-6 Astra still falls short, and why this is the “centaur period” of human plus AI. He argues that human progress has always been one giant recursive self-improvement loop, and shares his most controversial take: promising students should drop out and join the labs now. Hosted by Alfred Lin, Sequoia CapitalChapters: 0:00 – Introduction 0:09 – Why poker: a perfect strategy nobody knew 2:12 – How Noam would build a pokerbot in 60 minutes 4:37 – From poker to Diplomacy: where game theory breaks on irrational humans 9:39 – A crisis of faith and the bet on reasoning over bigger pre-training 13:01 – The unlock: models that think before acting 14:59 – The centaur period, and what gamers and AI researchers share 18:13 – Audience Q&amp;A: why models still can't build a great pokerbot alone 22:02 – Is chain of thought the right way to scale test-time compute? 23:42 – RSI and the case for dropping out to join the labs 27:54 – Lightning round: unsolved games and AI at the World Series of Poker ]]>"
+    },
+    {
+      "source": "podcast",
+      "name": "Unsupervised Learning",
+      "title": "Ep 98: China Expert on Jensen’s Return",
+      "guid": "36adfe0a-61bd-45ea-8069-54304171e5dd",
+      "url": "https://unsupervised-learning.simplecast.com/episodes/ep-98-china-expert-on-jensens-return-hq9diKMj",
+      "publishedAt": "2026-11-24T13:05:03.000Z",
+      "description": "ChinaTalk host Jordan Schneider joins Jacob Effron on the day Jensen Huang returned as NVIDIA's CEO to talk about what the comeback means for the AI ecosystem and US-China competition, and why he thinks the political fight over AI is only getting started. Jordan has run ChinaTalk, the newsletter and podcast on technology, China, and US policy, for the past ten years, and this is his fifth emergency episode in a week and a half. Jordan and Jacob discuss the fact pattern behind Jensen's ouster, why Jordan sees NVIDIA's blind eye to chip smuggling as the real scandal rather than the spy allegations, why he thinks a falling stock market moved Trump more than Chinese access to chips, and whether NVIDIA and America's AI build-out are stronger with Jensen back at the helm. They also cover the new Commerce rule cutting off Chinese remote access through Malaysian data centers, why Jordan believes Mythos ended the argument that AI is a normal technology, what founders should expect as China starts putting export controls on its own data and models, why humanoid robots can still barely pick up a muffin and how much of robotics runs on Chinese rare earths, and why he thinks money can't solve the coming political backlash against AI. (0:00) Intro (0:41) Jordan's Emergency Pod Streak (3:14) What Actually Happened at Nvidia (9:00) The Truth of the Spy Story (11:38) How China Is Reacting (13:38) The New Chip Export Rule (16:27) Why Trump Helped Bring Jensen Back (22:52) AI's Popularity Problem (26:20) Should We Sell Chips to China? (31:23) Advice for AI Founders (34:40) Robotics (36:48) Rare Earths and Magnets (38:16) The Next Emergency Pod Jacob is an AI investor at Redpoint Ventures. He's led Redpoint's investments in companies like Abridge, Physical Intelligence &#38; Legora. Follow Jacob on Twitter (@jacobeffron). On Unsupervised Learning we probe the sharpest minds in AI in search for the truth about what's real today, what will be real in the future and what it all means for businesses and the world. If you're a builder, researcher or investor navigating the AI world, this podcast will help you deconstruct and understand the most important breakthroughs and see a clearer picture of reality. Subscribe to this show to stay up to date on our latest episodes."
+    },
+    {
+      "source": "podcast",
+      "name": "AI & I by Every",
+      "title": "How OpenAI Decides What to Ship",
+      "guid": "flightcast:01M8S7H3QP8GXTMJ8917BG2TM6",
+      "url": "https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL",
+      "publishedAt": "2026-12-02T17:12:55.000Z",
+      "description": "Subscribe to Every (free for 14 days): https://every.to/youtube-every-offer?utm_source=youtube&amp;utm_campaign=thesis2027&amp;utm_content=thesistalkbuildingproducts How do you build a product when the next model could make some of your features obsolete? At Thesis: 2027, OpenAI's Andrew Ambrosino, who helped build Codex, joins Every's Dan Shipper to discuss why builders shouldn't get attached to what they've built, why people warm to agents that act like coworkers, and how OpenAI plans to declutter an app after months of shipping fast.&nbsp; Thesis: 2027 is made possible by our founding partners, Lovable and Notion. Lovable is the fastest way to turn ideas into software people love: https://link.lovable.dev/every Notion is the collaborative AI workspace where teams and agents work side by side: http://ntn.so/thesis Links to resources mentioned in the episode: Andrew Ambrosino: https://ambrosino.io Dan's piece on how Codex happened: https://every.to/p/how-codex-happened Dan's earlier conversation with Andrew and Thibault Sottiaux on AI &amp; I: https://every.to/podcast/how-openai-s-codex-team-uses-their-coding-agent Codex: https://chatgpt.com/codex/ ChatGPT: https://chatgpt.com OpenAI's dots: https://openai.com/index/introducing-dots/ The Every agent: https://every.to/agent &nbsp; OpenClaw: https://every.to/guides/claw-school &nbsp;"
     }
   ],
   "stats": {
-    "podcastEpisodes": 1
+    "podcastEpisodes": 5
   }
 }
