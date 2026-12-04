@@ -1,54 +1,36 @@
 {
-  "generatedAt": "2026-12-03T06:42:36.995Z",
+  "generatedAt": "2026-12-04T14:32:56.417Z",
   "lookbackHours": 336,
   "podcasts": [
     {
       "source": "podcast",
       "name": "Latent Space",
-      "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
-      "guid": "01a239ac-d265-7df0-b662-80ddbf84da4e",
-      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant",
-      "publishedAt": "2026-12-03T02:15:24.000Z",
-      "description": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the... Full show notes and links"
+      "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan &amp; Matt Palmer, SpaceXSI",
+      "guid": "01a23f3d-c179-714f-b133-e0927c964c0d",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi",
+      "publishedAt": "2026-12-04T04:16:07.000Z",
+      "description": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s... Full show notes and links"
     },
     {
       "source": "podcast",
-      "name": "Latent Space",
-      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero",
-      "guid": "01a23329-d529-7732-a524-03b750980c12",
-      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero",
-      "publishedAt": "2026-12-01T20:18:12.000Z",
-      "description": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an... Full show notes and links"
+      "name": "No Priors",
+      "title": "Why AGI Misses the Real Manufacturing Problem with Lumaril Founders Ben Duffield and Mark Elliot",
+      "guid": "aa8b54e2-eea1-11f1-a330-4bb7827505b6",
+      "url": "https://www.youtube.com/@NoPriorsPodcast",
+      "publishedAt": "2026-12-03T11:00:00.000Z",
+      "description": "America doesn’t need to “bring back” manufacturing. It needs to use the capacity it already has. Mark Elliot and Ben Duffield, two of the people behind Palantir Foundry, co-founded Lumaril, which uses AI to increase input from existing manufacturing plants: plastic recyclers, grain elevators, chemical facilities, and more. In this episode, Elad Gil speaks with Mark and Ben about how Lumaril connects to a plant’s existing sensors, cameras, and ERP systems. Mark and Ben talk about how Lumaril’s customer reinforcement learning models learn from the best human operators, then go beyond them, and how this has pushed one grain elevator to about 20% more throughput without any new equipment. They also discuss the impending crisis of knowledge transfer from retiring expert operators, why reindustrialization should start with ‘mothballed’ plants, why they get paid on production instead of selling software, and what they kept and dropped from their time at Palantir. Finally, they explain why the AGI view of self-building factories misses a key question: who’s going to operate them? Sign up for new podcasts every week. Email feedback to show@no-priors.com Follow us on Twitter: @NoPriorsPod | @Saranormous | @EladGil | @_markelliot | @lumaril Chapters: 00:00 – Trailer 01:00 – Ben Duffield and Mark Elliot Introduction 01:35 – Palantir early days and hypergrowth 03:40 – Moving into industrial AI 05:36 – Lumaril’s customers 07:24 – Bringing AI into industrial plants 09:57 – The model stack: custom RL models 10:46 – The operator retirement crisis 12:21 – Why we should celebrate the trades 13:59 – Reindustrializing the US 17:03 – Lumaril: Selling production, not software 19:04 – Palantir lessons to keep and unlearn 22:51 – Why Lumaril is forward deployed 24:24 – Hiring for curiosity 27:15 – Designing for the physical world 30:34 – Building for the next 100 years 33:32 – Why the AGI view misses the operator problem 35:55 – Reasons for optimism 37:53 – Conclusion ]]>"
     },
     {
       "source": "podcast",
-      "name": "Training Data",
-      "title": "OpenAI’s Noam Brown: Why Game Theory Didn’t Lead to General Intelligence (Live at No Limit Finals)",
-      "guid": "fa4bc7f0-e514-11f1-8a20-23a2aece5414",
-      "url": "https://www.youtube.com/playlist?list=PLOhHNjZItNnMm5tdW61JpnyxeYH5NDDx8",
-      "publishedAt": "2026-11-24T10:00:00.000Z",
-      "description": "Noam Brown built the first AIs to beat top poker professionals, then concluded that game theory, the field his career was built on, was not the path to general intelligence. Recorded live at the Finals of No Limit, Sequoia’s pokerbot tournament, the OpenAI researcher describes his “crisis of faith”: game theory assumes everyone is rational, and the Diplomacy bots that won were the ones trained on human data to model how people actually behave in the messy real world. That sent him to OpenAI and the work that became o1, at a time when much of the field believed a bigger pre-trained model would solve everything. Noam explains why he asks every new model to build a pokerbot, where GPT-6 Astra still falls short, and why this is the “centaur period” of human plus AI. He argues that human progress has always been one giant recursive self-improvement loop, and shares his most controversial take: promising students should drop out and join the labs now. Hosted by Alfred Lin, Sequoia CapitalChapters: 0:00 – Introduction 0:09 – Why poker: a perfect strategy nobody knew 2:12 – How Noam would build a pokerbot in 60 minutes 4:37 – From poker to Diplomacy: where game theory breaks on irrational humans 9:39 – A crisis of faith and the bet on reasoning over bigger pre-training 13:01 – The unlock: models that think before acting 14:59 – The centaur period, and what gamers and AI researchers share 18:13 – Audience Q&amp;A: why models still can't build a great pokerbot alone 22:02 – Is chain of thought the right way to scale test-time compute? 23:42 – RSI and the case for dropping out to join the labs 27:54 – Lightning round: unsolved games and AI at the World Series of Poker ]]>"
-    },
-    {
-      "source": "podcast",
-      "name": "Unsupervised Learning",
-      "title": "Ep 98: China Expert on Jensen’s Return",
-      "guid": "36adfe0a-61bd-45ea-8069-54304171e5dd",
-      "url": "https://unsupervised-learning.simplecast.com/episodes/ep-98-china-expert-on-jensens-return-hq9diKMj",
-      "publishedAt": "2026-11-24T13:05:03.000Z",
-      "description": "ChinaTalk host Jordan Schneider joins Jacob Effron on the day Jensen Huang returned as NVIDIA's CEO to talk about what the comeback means for the AI ecosystem and US-China competition, and why he thinks the political fight over AI is only getting started. Jordan has run ChinaTalk, the newsletter and podcast on technology, China, and US policy, for the past ten years, and this is his fifth emergency episode in a week and a half. Jordan and Jacob discuss the fact pattern behind Jensen's ouster, why Jordan sees NVIDIA's blind eye to chip smuggling as the real scandal rather than the spy allegations, why he thinks a falling stock market moved Trump more than Chinese access to chips, and whether NVIDIA and America's AI build-out are stronger with Jensen back at the helm. They also cover the new Commerce rule cutting off Chinese remote access through Malaysian data centers, why Jordan believes Mythos ended the argument that AI is a normal technology, what founders should expect as China starts putting export controls on its own data and models, why humanoid robots can still barely pick up a muffin and how much of robotics runs on Chinese rare earths, and why he thinks money can't solve the coming political backlash against AI. (0:00) Intro (0:41) Jordan's Emergency Pod Streak (3:14) What Actually Happened at Nvidia (9:00) The Truth of the Spy Story (11:38) How China Is Reacting (13:38) The New Chip Export Rule (16:27) Why Trump Helped Bring Jensen Back (22:52) AI's Popularity Problem (26:20) Should We Sell Chips to China? (31:23) Advice for AI Founders (34:40) Robotics (36:48) Rare Earths and Magnets (38:16) The Next Emergency Pod Jacob is an AI investor at Redpoint Ventures. He's led Redpoint's investments in companies like Abridge, Physical Intelligence &#38; Legora. Follow Jacob on Twitter (@jacobeffron). On Unsupervised Learning we probe the sharpest minds in AI in search for the truth about what's real today, what will be real in the future and what it all means for businesses and the world. If you're a builder, researcher or investor navigating the AI world, this podcast will help you deconstruct and understand the most important breakthroughs and see a clearer picture of reality. Subscribe to this show to stay up to date on our latest episodes."
-    },
-    {
-      "source": "podcast",
-      "name": "AI & I by Every",
-      "title": "How OpenAI Decides What to Ship",
-      "guid": "flightcast:01M8S7H3QP8GXTMJ8917BG2TM6",
-      "url": "https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL",
-      "publishedAt": "2026-12-02T17:12:55.000Z",
-      "description": "Subscribe to Every (free for 14 days): https://every.to/youtube-every-offer?utm_source=youtube&amp;utm_campaign=thesis2027&amp;utm_content=thesistalkbuildingproducts How do you build a product when the next model could make some of your features obsolete? At Thesis: 2027, OpenAI's Andrew Ambrosino, who helped build Codex, joins Every's Dan Shipper to discuss why builders shouldn't get attached to what they've built, why people warm to agents that act like coworkers, and how OpenAI plans to declutter an app after months of shipping fast.&nbsp; Thesis: 2027 is made possible by our founding partners, Lovable and Notion. Lovable is the fastest way to turn ideas into software people love: https://link.lovable.dev/every Notion is the collaborative AI workspace where teams and agents work side by side: http://ntn.so/thesis Links to resources mentioned in the episode: Andrew Ambrosino: https://ambrosino.io Dan's piece on how Codex happened: https://every.to/p/how-codex-happened Dan's earlier conversation with Andrew and Thibault Sottiaux on AI &amp; I: https://every.to/podcast/how-openai-s-codex-team-uses-their-coding-agent Codex: https://chatgpt.com/codex/ ChatGPT: https://chatgpt.com OpenAI's dots: https://openai.com/index/introducing-dots/ The Every agent: https://every.to/agent &nbsp; OpenClaw: https://every.to/guides/claw-school &nbsp;"
+      "name": "The MAD Podcast with Matt Turck",
+      "title": "Google's Comeback, US vs China & What Happens Next in AI | Nathan Lambert",
+      "guid": "bc8e5355-9c80-4cc8-bd20-7d460afc3acb",
+      "url": "https://podcasters.spotify.com/pod/show/firstmark/episodes/Googles-Comeback--US-vs-China--What-Happens-Next-in-AI--Nathan-Lambert-e3tfd5p",
+      "publishedAt": "2026-12-03T12:30:01.000Z",
+      "description": "Google is back with Gemini Neon, Anthropic is pacing the frontier, and Silicon Valley is debating an imminent AI singularity—yet Nathan Lambert argues we aren’t heading for a hard takeoff. In this episode of The MAD Podcast, Matt Turck sits down with Nathan Lambert—Co-founder and Executive Director of Trillium Labs, author of the Interconnects newsletter, and author of Reinforcement Learning from Human Feedback—to unpack what is actually happening inside frontier AI labs. They break down how research culture separates Anthropic, OpenAI, and Google DeepMind, why &quot;trust us, we&#39;re the good guys&quot; fails as an AI safety strategy, why interpretable chain-of-thought is giving way to looped transformers and latent reasoning, and why recursive self-improvement (RSI) still hits a wall on scientific intuition and real-world diffusion. Nathan also explains why he left Ai2 to build Trillium Labs as a nonprofit for open frontier science, why open-weight models—from Thinking Machines and Mistral Large 4 to Kimi K3.1 Pro and DeepSeek—face tough unit economics without a GPU surplus, and why Jensen Huang’s return to Nvidia matters for the open-source AI ecosystem. Finally, they dig into US–China model distillation, how AI-driven cyberattacks and enterprise privacy—from cyber defense to hedge funds—are driving demand for &quot;ownership of intelligence,&quot; and why 2027 could bring a major AI breakthrough in biology. (00:00) Cold open (00:27) Intro (00:53) Has Google&#39;s Gemini Neon caught up to Anthropic? (04:36) What makes an AI research lab culture win (07:28) Anthropic&#39;s culture and its safety blind spots (09:47) Dario Amodei&#39;s new essay on pacing the frontier (11:47) Should labs keep their best models internal? (13:22) Why readable chain of thought is going away (16:28) After coding: what AI automates next, and when (20:45) Why he doubts a software-only singularity (25:44) Leaving the Allen Institute to start Trillium (28:57) Why Trillium is a nonprofit, not a startup (31:25) What open post-training research really costs (34:07) Post-post-training: customizing open models (36:26) Can a custom open model keep up with the frontier? (40:19) If open models aren&#39;t cheaper, why use them? (43:26) How open model labs can actually make money (45:25) What Jensen Huang&#39;s return means for open AI (46:49) Thinking Machines and the state of US open models (47:42) New US compute rules and China&#39;s open labs (51:00) American AI, Chinese Roots? Who is distilling whom (55:49) Washington&#39;s push to label Chinese AI models (58:25) Privacy and ownership: the case for open models (59:46) Open models and cyberattacks: how big is the risk? (1:03:19) The most exciting open problems in post-training (1:07:38) Prediction: a biology breakthrough in 2027"
     }
   ],
   "stats": {
-    "podcastEpisodes": 5
+    "podcastEpisodes": 3
   }
 }
