@@ -1,36 +1,45 @@
 {
-  "generatedAt": "2026-12-04T14:32:56.417Z",
+  "generatedAt": "2026-12-05T15:24:17.837Z",
   "lookbackHours": 336,
   "podcasts": [
     {
       "source": "podcast",
       "name": "Latent Space",
-      "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan &amp; Matt Palmer, SpaceXSI",
-      "guid": "01a23f3d-c179-714f-b133-e0927c964c0d",
-      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi",
-      "publishedAt": "2026-12-04T04:16:07.000Z",
-      "description": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s... Full show notes and links"
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel &amp; Hugh Wimberly",
+      "guid": "01a2427a-14b8-79a0-a673-7dbadc6cdc64",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly",
+      "publishedAt": "2026-12-04T19:38:29.000Z",
+      "description": "Ode with Anthropic ( https://ode.com/ ) thinks you can build a trillion-dollar services business right now. Anthropic, Blackstone and Hellman & Friedman are among the investors who put $1.5 billion ( https://techcrunch.com/2026/05/04/anthropic-and-open... Full show notes and links"
     },
     {
       "source": "podcast",
-      "name": "No Priors",
-      "title": "Why AGI Misses the Real Manufacturing Problem with Lumaril Founders Ben Duffield and Mark Elliot",
-      "guid": "aa8b54e2-eea1-11f1-a330-4bb7827505b6",
-      "url": "https://www.youtube.com/@NoPriorsPodcast",
-      "publishedAt": "2026-12-03T11:00:00.000Z",
-      "description": "America doesn’t need to “bring back” manufacturing. It needs to use the capacity it already has. Mark Elliot and Ben Duffield, two of the people behind Palantir Foundry, co-founded Lumaril, which uses AI to increase input from existing manufacturing plants: plastic recyclers, grain elevators, chemical facilities, and more. In this episode, Elad Gil speaks with Mark and Ben about how Lumaril connects to a plant’s existing sensors, cameras, and ERP systems. Mark and Ben talk about how Lumaril’s customer reinforcement learning models learn from the best human operators, then go beyond them, and how this has pushed one grain elevator to about 20% more throughput without any new equipment. They also discuss the impending crisis of knowledge transfer from retiring expert operators, why reindustrialization should start with ‘mothballed’ plants, why they get paid on production instead of selling software, and what they kept and dropped from their time at Palantir. Finally, they explain why the AGI view of self-building factories misses a key question: who’s going to operate them? Sign up for new podcasts every week. Email feedback to show@no-priors.com Follow us on Twitter: @NoPriorsPod | @Saranormous | @EladGil | @_markelliot | @lumaril Chapters: 00:00 – Trailer 01:00 – Ben Duffield and Mark Elliot Introduction 01:35 – Palantir early days and hypergrowth 03:40 – Moving into industrial AI 05:36 – Lumaril’s customers 07:24 – Bringing AI into industrial plants 09:57 – The model stack: custom RL models 10:46 – The operator retirement crisis 12:21 – Why we should celebrate the trades 13:59 – Reindustrializing the US 17:03 – Lumaril: Selling production, not software 19:04 – Palantir lessons to keep and unlearn 22:51 – Why Lumaril is forward deployed 24:24 – Hiring for curiosity 27:15 – Designing for the physical world 30:34 – Building for the next 100 years 33:32 – Why the AGI view misses the operator problem 35:55 – Reasons for optimism 37:53 – Conclusion ]]>"
+      "name": "Latent Space",
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "guid": "01a2423f-00a7-79b0-bbe7-94b86bb3c8ae",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
+      "publishedAt": "2026-12-04T18:24:42.000Z",
+      "description": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica... Full show notes and links"
     },
     {
       "source": "podcast",
-      "name": "The MAD Podcast with Matt Turck",
-      "title": "Google's Comeback, US vs China & What Happens Next in AI | Nathan Lambert",
-      "guid": "bc8e5355-9c80-4cc8-bd20-7d460afc3acb",
-      "url": "https://podcasters.spotify.com/pod/show/firstmark/episodes/Googles-Comeback--US-vs-China--What-Happens-Next-in-AI--Nathan-Lambert-e3tfd5p",
-      "publishedAt": "2026-12-03T12:30:01.000Z",
-      "description": "Google is back with Gemini Neon, Anthropic is pacing the frontier, and Silicon Valley is debating an imminent AI singularity—yet Nathan Lambert argues we aren’t heading for a hard takeoff. In this episode of The MAD Podcast, Matt Turck sits down with Nathan Lambert—Co-founder and Executive Director of Trillium Labs, author of the Interconnects newsletter, and author of Reinforcement Learning from Human Feedback—to unpack what is actually happening inside frontier AI labs. They break down how research culture separates Anthropic, OpenAI, and Google DeepMind, why &quot;trust us, we&#39;re the good guys&quot; fails as an AI safety strategy, why interpretable chain-of-thought is giving way to looped transformers and latent reasoning, and why recursive self-improvement (RSI) still hits a wall on scientific intuition and real-world diffusion. Nathan also explains why he left Ai2 to build Trillium Labs as a nonprofit for open frontier science, why open-weight models—from Thinking Machines and Mistral Large 4 to Kimi K3.1 Pro and DeepSeek—face tough unit economics without a GPU surplus, and why Jensen Huang’s return to Nvidia matters for the open-source AI ecosystem. Finally, they dig into US–China model distillation, how AI-driven cyberattacks and enterprise privacy—from cyber defense to hedge funds—are driving demand for &quot;ownership of intelligence,&quot; and why 2027 could bring a major AI breakthrough in biology. (00:00) Cold open (00:27) Intro (00:53) Has Google&#39;s Gemini Neon caught up to Anthropic? (04:36) What makes an AI research lab culture win (07:28) Anthropic&#39;s culture and its safety blind spots (09:47) Dario Amodei&#39;s new essay on pacing the frontier (11:47) Should labs keep their best models internal? (13:22) Why readable chain of thought is going away (16:28) After coding: what AI automates next, and when (20:45) Why he doubts a software-only singularity (25:44) Leaving the Allen Institute to start Trillium (28:57) Why Trillium is a nonprofit, not a startup (31:25) What open post-training research really costs (34:07) Post-post-training: customizing open models (36:26) Can a custom open model keep up with the frontier? (40:19) If open models aren&#39;t cheaper, why use them? (43:26) How open model labs can actually make money (45:25) What Jensen Huang&#39;s return means for open AI (46:49) Thinking Machines and the state of US open models (47:42) New US compute rules and China&#39;s open labs (51:00) American AI, Chinese Roots? Who is distilling whom (55:49) Washington&#39;s push to label Chinese AI models (58:25) Privacy and ownership: the case for open models (59:46) Open models and cyberattacks: how big is the risk? (1:03:19) The most exciting open problems in post-training (1:07:38) Prediction: a biology breakthrough in 2027"
+      "name": "Latent Space",
+      "title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
+      "guid": "01a214b9-5541-7a74-8098-e2b949bce219",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/the_revolution_vs_the_renaissance_thariq_shihipar_openai",
+      "publishedAt": "2026-11-25T22:28:01.000Z",
+      "description": "AI can make software cheap enough to produce by the thousand and still give you more time to make one thing feel right. At AI Engineer CODE, Thariq Shihipar shows how those two futures can coexist. In his fighting game, he edits the size of a rock in t... Full show notes and links"
+    },
+    {
+      "source": "podcast",
+      "name": "AI & I by Every",
+      "title": "Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried",
+      "guid": "flightcast:01M8YG05PW7WNP53KK12D62GD3",
+      "url": "https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL",
+      "publishedAt": "2026-12-04T18:53:36.000Z",
+      "description": "Subscribe to Every (free for 14 days): https://every.to/youtube-every-offer?utm_source=youtube&amp;utm_campaign=bau&amp;utm_content=every-261204-video What does the future hold for established SaaS when anyone can vibe code their own tailor-made version? On this week's episode of The Every Podcast , 37signals cofounder and Basecamp CEO Jason Fried joins Every's Dan Shipper to discuss how his company's building principles are changing, how to maintain a cohesive product when the cost of exploration is low, and why getting users to pay for new software is harder than ever.&nbsp; This episode is sponsored by Google Gemini. Gemini 4 Neon is frontier-level intelligence built for daily production work, from multi-file code changes to finished deliverables. Try it in Google Antigravity, the Gemini API, and the Gemini app. Google Antigravity: https://antigravity.google?utm_source=youtube&amp;utm_medium=paid-partner&amp;utm_campaign=aitl&amp;utm_content=every Gemini API: https://aistudio.google.com/prompts/new_chat?model=gemini-4-neon Gemini app: https://gemini.google.com Resources mentioned: Basecamp: https://basecamp.com Hey: https://hey.com Shape Up: https://basecamp.com/shapeup Getting Real : https://basecamp.com/gettingreal Omarchy: https://omarchy.org \"The Obvious, the Easy, and the Possible\" by Jason Fried: https://signalvnoise.com/posts/3047-the-obvious-the-easy-and-the-possible \"A bespoke software revolution? I don't buy it\" by Jason Fried: https://world.hey.com/jason/the-bespoke-software-revolution-i-m-not-buying-it-4bfad9ec Dan's first interview with Jason on Every: https://every.to/podcast/what-jason-fried-learned-from-26-years-of-building-great-products Chapters 00:00 Intro: Basecamp in the AI era 05:05 Why Jason Fried changed his mind about AI 08:29 Google Gemini sponsorship 10:13 Rebuilding Hey as six native apps 13:22 Rethinking Shape Up for AI 16:24 From written pitches to working prototypes 19:04 Designing products for humans and agents 28:12 Product taste and rapid iteration 33:39 Why AI still needs human judgment 42:02 Is the SaaSpocalypse real? 46:11 Turning customer service into customer delight 50:10 Why group software is harder to replace 56:37 Keeping work enjoyable as AI accelerates 59:14 Dan’s predictions for the next year 1:04:04 Exploring AI beyond language models"
     }
   ],
   "stats": {
-    "podcastEpisodes": 3
+    "podcastEpisodes": 4
   }
 }
