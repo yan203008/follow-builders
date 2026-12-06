@@ -1,45 +1,36 @@
 {
-  "generatedAt": "2026-12-05T15:24:17.837Z",
+  "generatedAt": "2026-12-06T15:26:57.740Z",
   "lookbackHours": 336,
   "podcasts": [
     {
       "source": "podcast",
       "name": "Latent Space",
-      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel &amp; Hugh Wimberly",
-      "guid": "01a2427a-14b8-79a0-a673-7dbadc6cdc64",
-      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly",
-      "publishedAt": "2026-12-04T19:38:29.000Z",
-      "description": "Ode with Anthropic ( https://ode.com/ ) thinks you can build a trillion-dollar services business right now. Anthropic, Blackstone and Hellman & Friedman are among the investors who put $1.5 billion ( https://techcrunch.com/2026/05/04/anthropic-and-open... Full show notes and links"
+      "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+      "guid": "01a248d3-1efc-7875-82d0-8d4ec80a004c",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv",
+      "publishedAt": "2026-12-06T05:37:01.000Z",
+      "description": "Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models. Explore all 100 papers in our 2026 Paper Index ( https://lspapers.netlify.app/ ... Full show notes and links"
     },
     {
       "source": "podcast",
       "name": "Latent Space",
-      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
-      "guid": "01a2423f-00a7-79b0-bbe7-94b86bb3c8ae",
-      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
-      "publishedAt": "2026-12-04T18:24:42.000Z",
-      "description": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica... Full show notes and links"
+      "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
+      "guid": "01a21efa-24c7-73e6-9c0f-67c191aeb8ff",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_the_ai_training_data_market_gabe_greenberg_g2i",
+      "publishedAt": "2026-11-27T22:19:18.000Z",
+      "description": "A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders turn into bigger... Full show notes and links"
     },
     {
       "source": "podcast",
       "name": "Latent Space",
-      "title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
-      "guid": "01a214b9-5541-7a74-8098-e2b949bce219",
-      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/the_revolution_vs_the_renaissance_thariq_shihipar_openai",
-      "publishedAt": "2026-11-25T22:28:01.000Z",
-      "description": "AI can make software cheap enough to produce by the thousand and still give you more time to make one thing feel right. At AI Engineer CODE, Thariq Shihipar shows how those two futures can coexist. In his fighting game, he edits the size of a rock in t... Full show notes and links"
-    },
-    {
-      "source": "podcast",
-      "name": "AI & I by Every",
-      "title": "Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried",
-      "guid": "flightcast:01M8YG05PW7WNP53KK12D62GD3",
-      "url": "https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL",
-      "publishedAt": "2026-12-04T18:53:36.000Z",
-      "description": "Subscribe to Every (free for 14 days): https://every.to/youtube-every-offer?utm_source=youtube&amp;utm_campaign=bau&amp;utm_content=every-261204-video What does the future hold for established SaaS when anyone can vibe code their own tailor-made version? On this week's episode of The Every Podcast , 37signals cofounder and Basecamp CEO Jason Fried joins Every's Dan Shipper to discuss how his company's building principles are changing, how to maintain a cohesive product when the cost of exploration is low, and why getting users to pay for new software is harder than ever.&nbsp; This episode is sponsored by Google Gemini. Gemini 4 Neon is frontier-level intelligence built for daily production work, from multi-file code changes to finished deliverables. Try it in Google Antigravity, the Gemini API, and the Gemini app. Google Antigravity: https://antigravity.google?utm_source=youtube&amp;utm_medium=paid-partner&amp;utm_campaign=aitl&amp;utm_content=every Gemini API: https://aistudio.google.com/prompts/new_chat?model=gemini-4-neon Gemini app: https://gemini.google.com Resources mentioned: Basecamp: https://basecamp.com Hey: https://hey.com Shape Up: https://basecamp.com/shapeup Getting Real : https://basecamp.com/gettingreal Omarchy: https://omarchy.org \"The Obvious, the Easy, and the Possible\" by Jason Fried: https://signalvnoise.com/posts/3047-the-obvious-the-easy-and-the-possible \"A bespoke software revolution? I don't buy it\" by Jason Fried: https://world.hey.com/jason/the-bespoke-software-revolution-i-m-not-buying-it-4bfad9ec Dan's first interview with Jason on Every: https://every.to/podcast/what-jason-fried-learned-from-26-years-of-building-great-products Chapters 00:00 Intro: Basecamp in the AI era 05:05 Why Jason Fried changed his mind about AI 08:29 Google Gemini sponsorship 10:13 Rebuilding Hey as six native apps 13:22 Rethinking Shape Up for AI 16:24 From written pitches to working prototypes 19:04 Designing products for humans and agents 28:12 Product taste and rapid iteration 33:39 Why AI still needs human judgment 42:02 Is the SaaSpocalypse real? 46:11 Turning customer service into customer delight 50:10 Why group software is harder to replace 56:37 Keeping work enjoyable as AI accelerates 59:14 Dan’s predictions for the next year 1:04:04 Exploring AI beyond language models"
+      "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+      "guid": "01a21990-d1c6-7354-bf88-7bee4614656f",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_clay_builds_gtm_agents_jeff_barg_head_of_ai",
+      "publishedAt": "2026-11-26T22:44:44.000Z",
+      "description": "Clay ( https://www.clay.com/ ) wants you to get about the same results whether you use its own agent or point Claude Code at Clay. Usage is already split close to 50/50 between Clay’s agent and outside harnesses. In this episode, we chat with Jeff Barg... Full show notes and links"
     }
   ],
   "stats": {
-    "podcastEpisodes": 4
+    "podcastEpisodes": 3
   }
 }
