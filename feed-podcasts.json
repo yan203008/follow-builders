@@ -1,36 +1,8 @@
 {
-  "generatedAt": "2026-12-06T15:26:57.740Z",
+  "generatedAt": "2026-12-07T18:52:18.248Z",
   "lookbackHours": 336,
-  "podcasts": [
-    {
-      "source": "podcast",
-      "name": "Latent Space",
-      "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
-      "guid": "01a248d3-1efc-7875-82d0-8d4ec80a004c",
-      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv",
-      "publishedAt": "2026-12-06T05:37:01.000Z",
-      "description": "Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models. Explore all 100 papers in our 2026 Paper Index ( https://lspapers.netlify.app/ ... Full show notes and links"
-    },
-    {
-      "source": "podcast",
-      "name": "Latent Space",
-      "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
-      "guid": "01a21efa-24c7-73e6-9c0f-67c191aeb8ff",
-      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_the_ai_training_data_market_gabe_greenberg_g2i",
-      "publishedAt": "2026-11-27T22:19:18.000Z",
-      "description": "A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders turn into bigger... Full show notes and links"
-    },
-    {
-      "source": "podcast",
-      "name": "Latent Space",
-      "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
-      "guid": "01a21990-d1c6-7354-bf88-7bee4614656f",
-      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_clay_builds_gtm_agents_jeff_barg_head_of_ai",
-      "publishedAt": "2026-11-26T22:44:44.000Z",
-      "description": "Clay ( https://www.clay.com/ ) wants you to get about the same results whether you use its own agent or point Claude Code at Clay. Usage is already split close to 50/50 between Clay’s agent and outside harnesses. In this episode, we chat with Jeff Barg... Full show notes and links"
-    }
-  ],
+  "podcasts": [],
   "stats": {
-    "podcastEpisodes": 3
+    "podcastEpisodes": 0
   }
 }
