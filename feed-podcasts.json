@@ -1,8 +1,27 @@
 {
-  "generatedAt": "2026-12-07T18:52:18.248Z",
+  "generatedAt": "2026-12-08T17:56:11.482Z",
   "lookbackHours": 336,
-  "podcasts": [],
+  "podcasts": [
+    {
+      "source": "podcast",
+      "name": "Latent Space",
+      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "guid": "01a2562a-96b4-7910-a98f-6cebe16fcc6e",
+      "url": "https://latent.space/p/apify",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "description": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ... Full show notes and links"
+    },
+    {
+      "source": "podcast",
+      "name": "Latent Space",
+      "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+      "guid": "01a252aa-c85c-79b6-b1a5-9ef409bb00d0",
+      "url": "https://latent.space/p/multiply",
+      "publishedAt": "2026-12-07T22:44:03.000Z",
+      "description": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t... Full show notes and links"
+    }
+  ],
   "stats": {
-    "podcastEpisodes": 0
+    "podcastEpisodes": 2
   }
 }
