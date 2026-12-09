@@ -1,27 +1,18 @@
 {
-  "generatedAt": "2026-12-08T17:56:11.482Z",
+  "generatedAt": "2026-12-09T20:18:54.115Z",
   "lookbackHours": 336,
   "podcasts": [
     {
       "source": "podcast",
-      "name": "Latent Space",
-      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
-      "guid": "01a2562a-96b4-7910-a98f-6cebe16fcc6e",
-      "url": "https://latent.space/p/apify",
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "description": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ... Full show notes and links"
-    },
-    {
-      "source": "podcast",
-      "name": "Latent Space",
-      "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
-      "guid": "01a252aa-c85c-79b6-b1a5-9ef409bb00d0",
-      "url": "https://latent.space/p/multiply",
-      "publishedAt": "2026-12-07T22:44:03.000Z",
-      "description": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t... Full show notes and links"
+      "name": "AI & I by Every",
+      "title": "Is AI a Bubble? A VC and a Hedge Fund CEO Weigh In",
+      "guid": "flightcast:01M9B9FC696D85JJPWTMWJDJBH",
+      "url": "https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL",
+      "publishedAt": "2026-12-09T17:00:24.000Z",
+      "description": "Subscribe to Every (free for 14 days): https://every.to/youtube-every-offer?utm_source=youtube&amp;utm_campaign=thesis2027&amp;utm_content=thesistalkisitpricedin What has to be true for today’s AI valuations to make sense? At Thesis: 2027, Sequoia Capital’s Lauren Reeder and Walleye Capital CEO and CIO Will England join Every’s Natalia Quintero to debate whether we're in a bubble, how far AI’s coding breakthroughs can carry over to the physical world, and where the returns on the AI buildout might come from. Thesis: 2027 is made possible by our founding partners, Lovable and Notion. Lovable is the fastest way to turn ideas into software people love: https://link.lovable.dev/every Notion is the collaborative AI workspace where teams and agents work side by side: http://ntn.so/thesis"
     }
   ],
   "stats": {
-    "podcastEpisodes": 2
+    "podcastEpisodes": 1
   }
 }
