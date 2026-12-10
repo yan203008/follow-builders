@@ -1,18 +1,36 @@
 {
-  "generatedAt": "2026-12-09T20:18:54.115Z",
+  "generatedAt": "2026-12-10T22:13:19.723Z",
   "lookbackHours": 336,
   "podcasts": [
     {
       "source": "podcast",
-      "name": "AI & I by Every",
-      "title": "Is AI a Bubble? A VC and a Hedge Fund CEO Weigh In",
-      "guid": "flightcast:01M9B9FC696D85JJPWTMWJDJBH",
-      "url": "https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL",
-      "publishedAt": "2026-12-09T17:00:24.000Z",
-      "description": "Subscribe to Every (free for 14 days): https://every.to/youtube-every-offer?utm_source=youtube&amp;utm_campaign=thesis2027&amp;utm_content=thesistalkisitpricedin What has to be true for today’s AI valuations to make sense? At Thesis: 2027, Sequoia Capital’s Lauren Reeder and Walleye Capital CEO and CIO Will England join Every’s Natalia Quintero to debate whether we're in a bubble, how far AI’s coding breakthroughs can carry over to the physical world, and where the returns on the AI buildout might come from. Thesis: 2027 is made possible by our founding partners, Lovable and Notion. Lovable is the fastest way to turn ideas into software people love: https://link.lovable.dev/every Notion is the collaborative AI workspace where teams and agents work side by side: http://ntn.so/thesis"
+      "name": "Latent Space",
+      "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+      "guid": "01a22d9e-c7cb-7bc6-88d0-c2532495e98e",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research",
+      "publishedAt": "2026-11-30T18:51:36.000Z",
+      "description": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky... Full show notes and links"
+    },
+    {
+      "source": "podcast",
+      "name": "No Priors",
+      "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+      "guid": "9f4e991a-f453-11f1-870a-5fa37c4fd105",
+      "url": "https://www.youtube.com/@NoPriorsPodcast",
+      "publishedAt": "2026-12-10T11:00:00.000Z",
+      "description": "Cognition went from zero to $1.3 billion of revenue in two years. Scott Wu, co-founder and CEO of Cognition, breaks down how Devin, their AI software engineer, is reshaping enterprise AI, software engineering, and cybersecurity.&nbsp; Scott joins Elad Gil and Sarah Guo to talk about why Cognition is model-agnostic, how Citibank is using Devin to cut spend on outsourcing, why individual hackers now have nation-state attack capabilities, and why recursive self-improvement is already changing how the next generation of AI models gets built. He also shares his AI-pilled view on knowledge work, robotics, biology, and why he believes AI won’t kill software engineering jobs, but instead create far more of them.&nbsp; Sign up for new podcasts every week. Email feedback to show@no-priors.com Follow us on Twitter: @NoPriorsPod | @Saranormous | @EladGil | @ScottWu46 | @cognition Chapters: 00:00 – Trailer 00:32 – Scott Wu Introduction 01:07 – Devin: the first AI coding agent 03:04 – Will AI kill software engineering jobs? 04:48 – How Citibank uses Devin to cut outsourcing 06:07 – Why Devin is model-agnostic 07:32 – Why the “SaaS-pocalypse” is overblown 09:59 – The “Vuln-pocalypse”: AI and cybersecurity 13:40 – Security vs. safety 15:30 – Is the internet over, or is this a one-time cost? 18:05 – Recursive self-improvement (RSI) 21:52 – Change management and intelligence saturation 22:44 – Will coding agents take over all knowledge work? 25:10 – Model capability vs. default behavior 27:35 – Scott’s most AI-pilled hot takes 33:13 – AI in the physical world: robotics 34:55 – AI in biology: is the bottleneck data or regulation? 37:55 – Poker, Go, and the hidden depth of intelligence 44:17 – High-risk strategy and decisions 46:42 – Cognition’s growth and what’s next 48:32 – Conclusion ]]>"
+    },
+    {
+      "source": "podcast",
+      "name": "The MAD Podcast with Matt Turck",
+      "title": "Every Piece of Software Will Need to Be Rewritten | Matan Grinberg (Factory)",
+      "guid": "664241e5-5137-4306-9d54-a794ceb0a546",
+      "url": "https://podcasters.spotify.com/pod/show/firstmark/episodes/Every-Piece-of-Software-Will-Need-to-Be-Rewritten--Matan-Grinberg-Factory-e3tuaht",
+      "publishedAt": "2026-12-10T12:30:00.000Z",
+      "description": "Can AI break encryption? Days after the US government urged a move to post-quantum cryptography, following discoveries made by AI labs, Matan Grinberg says it's time to worry, not panic, and to move fast. Matan is the co-founder and CEO of Factory, the $5 billion company behind the Droid coding agents, and a theoretical physicist by training. His bigger claim: every piece of software will need to be rewritten in the next six to twelve months, and then again every time a new frontier model ships. Then we open up the software factory: agents that run for weeks, why coding was never the hard part, why more code hasn't meant more shipped software, and what makes a great harness. Matan also reveals that open models already carry more than half the tokens at many Factory customers, and that parts of Factory's own codebase are now 70% written by Factory. (00:00) Cold open and intro (00:58) AI vs. encryption: worry, but don't panic (03:53) \"Haul ass\": how urgent is the migration? (05:22) Factory shipped an open-source fix in 24 hours (07:03) Why agents crush needle-in-a-haystack work (10:16) Why engineers will become security engineers (10:58) Are AI models too powerful to release fast? (13:18) Why all software will be rewritten, nonstop (15:30) Software factories: you already have one (18:58) Why bragging about 50 agents misses the point (22:17) The IDE isn't dead, but it's not the future (29:09) Where enterprises start: cyber comes first (32:15) More code, same output: the review bottleneck (33:45) Why coding was never the hard part of software (37:41) Agents that run for weeks: Missions, Workstreams (40:48) Beating context rot in long-running agents (42:46) Should agents approve other agents' code? (44:11) Why model-agnostic harnesses perform better (46:19) MCP tools or a sandbox? Give agents a computer (47:29) Will the model labs swallow the harness? (49:05) Open models top 50% of tokens at many customers (51:00) Open vs. closed: how enterprises really choose (55:39) In parts of Factory, 70% of code is AI-written (56:42) A foot in both worlds: frontier and enterprise (58:41) Think 2x, not 10%: who wins with agents (1:00:58) \"Live every moment to the point of tears\""
     }
   ],
   "stats": {
-    "podcastEpisodes": 1
+    "podcastEpisodes": 3
   }
 }
