@@ -1,36 +1,18 @@
 {
-  "generatedAt": "2026-12-15T01:05:43.680Z",
+  "generatedAt": "2026-12-16T02:04:49.156Z",
   "lookbackHours": 336,
   "podcasts": [
     {
       "source": "podcast",
       "name": "Latent Space",
-      "title": "⚡ Silicon Valley Is Reward Hacking — Jessy Huang",
-      "guid": "youtube:c6005rsvdAg",
-      "url": "https://www.youtube.com/watch?v=c6005rsvdAg",
-      "publishedAt": "2026-12-13T22:14:15.000Z",
-      "description": "Watch the full show on YouTube: https://www.youtube.com/watch?v=c6005rsvdAg Full show notes and links"
-    },
-    {
-      "source": "podcast",
-      "name": "Latent Space",
-      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
-      "guid": "01a248d3-1efc-7875-82d0-8d4ec80a004c",
-      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026",
-      "publishedAt": "2026-12-06T05:37:01.000Z",
-      "description": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th... Full show notes and links"
-    },
-    {
-      "source": "podcast",
-      "name": "Unsupervised Learning",
-      "title": "Ep 99: What’s Next for AI Training Data: Synthetic Data, RL &amp; Owning Your Model",
-      "guid": "2591d9f9-0d33-40ea-9b4f-25c39daba772",
-      "url": "https://unsupervised-learning.simplecast.com/episodes/ep-99-whats-next-for-ai-training-data-synthetic-data-rl-owning-your-model-Fj2Lb8Ok",
-      "publishedAt": "2026-12-14T13:55:09.000Z",
-      "description": "DatologyAI co-founder and CEO Ari Morcos joins Jacob Effron to talk about why data is one of the most underinvested levers in AI, and why curating it well matters more than ever as compute stays scarce. Ari trained as a neuroscientist before moving into machine learning and has worked at Google DeepMind and Meta. He now runs DatologyAI, which recently passed a billion-dollar valuation. Ari and Jacob discuss why self-supervised learning, more than the transformer, set off the LLM revolution. They cover why most data teaches models nothing and some teaches them the wrong thing, and why humans turn out to be poor judges of what makes a data point good. They get into the cultural reasons data work has been treated as lower-status plumbing, and why Ari sees that mispricing as an arbitrage opportunity. Ari explains why synthetic data generated from scratch is \"distillation in disguise,\" while rephrasing well-chosen real data can produce a student model that beats its teacher. He also argues that Ilya was wrong about the data wall: we've only hand-squeezed the orange that is the internet, before even counting proprietary data. They also cover what separates a good RL environment from a bad one, how monkeys from his PhD research mirror the way models reward-hack, and why a specialized model will always beat a general-purpose one at the same cost. Other topics include his prediction that enterprises will need no AI expertise to train their own models by the end of 2027, the gap between curation for text and for vision-language models, a counterintuitive finding that math data improves coding, and where the data vendor business is headed. The episode closes with his takes on Google, Meta and the Applied Compute acquisition, and why quant firms want models with strict knowledge cutoffs for backtesting. &#160; (0:00) Intro (1:26) How Training Data Has Evolved (5:25) Why More Data Isn't Always Better (8:55) Why Data Is Under-Invested In (12:47) Where Synthetic Data Works (17:42) Where Synthetic Data Goes Wrong (19:09) Revisiting the Data Wall (22:27) What Datology Does (and Doesn't Do) (24:12) What Makes a Good RL Environment (28:34) When to Train Your Own Models (31:11) How Many Models Will Enterprises Need? (33:11) AI Talent Inside Enterprises (35:04) Auto Research and RSI (37:49) Multimodal Data (39:38) What Makes Good VLM Data (41:21) Data Budgets Across Domains (44:00) Data for Biology Models (46:13) Quickfire &#160; Jacob is an AI investor at Redpoint Ventures. He's led Redpoint's investments in companies like Abridge, Physical Intelligence &#38; Legora. Follow Jacob on Twitter (@jacobeffron). On Unsupervised Learning we probe the sharpest minds in AI in search for the truth about what's real today, what will be real in the future and what it all means for businesses and the world. If you're a builder, researcher or investor navigating the AI world, this podcast will help you deconstruct and understand the most important breakthroughs and see a clearer picture of reality. Subscribe to this show to stay up to date on our latest episodes."
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "guid": "01a27bac-5d03-711c-b979-513824f283c2",
+      "url": "https://latent.space/p/harbor",
+      "publishedAt": "2026-12-15T21:51:03.000Z",
+      "description": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin ( https://x.com/Rosierosiiiie/status/2132277375010533646 ), a Har... Full show notes and links"
     }
   ],
   "stats": {
-    "podcastEpisodes": 3
+    "podcastEpisodes": 1
   }
 }
