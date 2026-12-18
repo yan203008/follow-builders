@@ -1,45 +1,36 @@
 {
-  "generatedAt": "2026-12-17T12:41:34.458Z",
+  "generatedAt": "2026-12-18T12:18:10.396Z",
   "lookbackHours": 336,
   "podcasts": [
     {
       "source": "podcast",
       "name": "Latent Space",
-      "title": "🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics",
-      "guid": "01a281bc-e138-7f24-b085-d6ef0c4963a5",
-      "url": "https://latent.space/p/dyno",
-      "publishedAt": "2026-12-17T02:22:56.000Z",
-      "description": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept... Full show notes and links"
+      "title": "The State of Agent Engineering — Harrison Chase &amp; Julia Schottenstein, LangChain",
+      "guid": "01a2835b-59cc-71fb-b937-bf1c3a7c9c7c",
+      "url": "https://latent.space/p/langchain-agents",
+      "publishedAt": "2026-12-17T14:07:52.000Z",
+      "description": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe... Full show notes and links"
     },
     {
       "source": "podcast",
-      "name": "No Priors",
-      "title": "What's Next in AI for 2027? RSI, Biology, Robotics &amp; Cybersecurity",
-      "guid": "e99086a2-f9bf-11f1-a9e9-f3ff43f922e4",
-      "url": "https://www.youtube.com/@NoPriorsPodcast",
-      "publishedAt": "2026-12-17T11:00:00.000Z",
-      "description": "AI didn’t just get faster this year—we may have seen decades, if not a century, of progress in a single month. So what happens when that speed hits biology, robotics, hardware, and cybersecurity all at once? In this end-of-year episode, Elad Gil and Sarah Guo look back at advancements in AI in 2026 and look forward to 2027 and beyond. They cover AI-native drug discovery and why regulation, not science, may be pharma's real bottleneck. They also discuss biohacking and DIY treatment, Claude teaching itself to use a robotic arm in 30 minutes, and AI-driven hardware design. They also touch on the shift from single agents to agent teams, the coming \"vulnpocalypse\" in cybersecurity, and a precise definition of recursive self-improvement (RSI). Plus, Elad predicts that 99% of people will barely notice AI next year, while the 1% using it deeply will move exponentially. Sign up for new podcasts every week. Email feedback to show@no-priors.com Follow us on Twitter: @NoPriorsPod | @Saranormous | @EladGil&nbsp; Chapters: 00:00 – Trailer 00:32 – Sci-fi recommendations 03:07 – A century of progress in one month 04:10 – Is math a bottleneck for progress? 05:33 – AI in biology and drug discovery 09:01 – Why drug development has stagnated 11:38 – Robotics and AI 13:46 – AI designing its own hardware 15:18 – Inventing around chip and supply-chain bottlenecks 17:57 – Agent swarms, or agent teams? 18:55 – Cybersecurity and the ‘vulnpocalypse’&nbsp; 22:40 – Acting like you believe in RSI 24:18 – 99% unaffected, 1% massively accelerated 27:14 – Most major AI labs are now public 28:07 – Conclusion ]]>"
-    },
-    {
-      "source": "podcast",
-      "name": "The MAD Podcast with Matt Turck",
-      "title": "AI Cracked Riemann. But Can It Really Invent? | Kenneth Stanley (ex-OpenAI)",
-      "guid": "9ef83774-02fa-4678-a61c-fff9dc88f6e3",
-      "url": "https://podcasters.spotify.com/pod/show/firstmark/episodes/AI-Cracked-Riemann--But-Can-It-Really-Invent---Kenneth-Stanley-ex-OpenAI-e3ueanl",
-      "publishedAt": "2026-12-17T12:30:01.000Z",
-      "description": "AI may have just proved the Riemann hypothesis, one of the great open problems in mathematics. So can AI really invent? Kenneth Stanley is a founding pioneer of open-endedness, the study of how AI could become endlessly creative on its own. He led that research at OpenAI, co-wrote the cult classic Why Greatness Cannot Be Planned, and now leads open-endedness at Lila Sciences. In this conversation he explains why solving a famous problem and having an original idea are different things, and why today&#39;s models get there through enormous compute and not through efficient insight. Ken makes the case that creativity may not simply fall out of scale. He pokes holes in the bitter lesson, explains why a large language model is like &quot;a very old and very experienced person&quot; that is &quot;drowning in dogma,&quot; and describes the creative paradox: training a model on great ideas teaches it to imitate them. We also cover what open-endedness is in plain English, why objectives can block the biggest breakthroughs, how Lila&#39;s AI-run labs put this to work, and why recursive self-improvement could get stuck. (00:00) Cold open &amp; Intro (01:13) Why creativity is the real test of intelligence (02:36) Riemann and Navier-Stokes: is this creativity? (05:11) AI &quot;slop&quot; and the efficiency of insight (08:28) Solving a given problem vs. choosing the problem (11:30) Will scale alone make AI creative? (13:34) The bitter lesson, explained (14:42) Where the bitter lesson may break: fresh eyes (16:14) Why newcomers drive so much innovation (19:38) Why LLMs are &quot;drowning in dogma&quot; (20:09) The creative paradox: imitation kills novelty (22:21) Creativity as the heart of intelligence (23:11) Rewarding the process, not the idea (26:26) What is open-endedness, in plain English? (28:55) The holy grail: a program never worth turning off (29:37) Is open-endedness a field, a technique, or more? (31:12) Why Greatness Cannot Be Planned (34:03) Stepping stones: vacuum tubes and computers (37:34) What would an open-ended AI look like? (39:44) Constraints without control, and Einstein (43:26) Built on LLMs, or a whole new stack? (45:20) How the big labs think about open-endedness (48:49) Lila Sciences and the wheel of science (51:30) Amazon, objectives and open-ended discovery (53:52) Beyond LLMs: compute masks inefficiency (58:07) Why self-improving AI could get stuck (1:01:45) Hard takeoff and what comes next"
+      "name": "Unsupervised Learning",
+      "title": "Ep 100: The State of Compute With Sail CEO Neil Movva",
+      "guid": "47be3e7c-bcd9-42cc-bbb3-0c53c64baaaa",
+      "url": "https://unsupervised-learning.simplecast.com/episodes/ep-100-the-state-of-compute-with-sail-ceo-neil-movva-Uz5_F6Ha",
+      "publishedAt": "2026-12-17T13:55:47.000Z",
+      "description": "Neil Movva, founder of Sail Inference, argues that AI's next winners won't outbid the frontier labs for the same megawatts. They'll use different ones. Neil spends his days buying GPU capacity around the world and selling inference by the token. That gives him a rare view of how the compute market actually works: messy, relationship-driven and far from a commodity. Neil and Jacob discuss why \"nothing is real until you've wired 30 million,\" how deals pass through as many as five layers of brokers, and why a single question about InfiniBand versus RoCE can expose a seller who doesn't know what they're selling. They get into how Nvidia deliberately created the neocloud market by sending supply to \"mom and pop neoclouds\" when it could likely charge twice as much. Neil also explains why he thinks that window bought just enough time for AMD, TPUs, Trainium and new chip startups to become viable. He responds to the claim that AI-designed chips will erase Nvidia's moat by arguing that \"Nvidia is not here for lack of designs.\" The real constraint is one tape-out a year at a few hundred million dollars each. They also cover why compute isn't oil, since bigger clusters are worth disproportionately more and a GPU contract can't be physically settled, and what that means for compute marketplaces. Other topics include what the midterms mean for building data centers, why Neil expects most inference to run on non-Nvidia chips by 2028 while Nvidia keeps its hold on training, and the tradeoffs of Cerebras's wafer-scale design. They discuss why China is closer to chip parity than many assume, why financing may be the hardest moat for alternative chips to cross, and why open-source models carry 70% of OpenRouter's tokens but only 30% of its revenue. &#160; (0:00) Intro (1:17) The State of Compute Today (5:32) Inside the Compute Market (8:48) Is TSMC's Market Power Overstated? (13:18) Competing With the Labs for Chips (15:04) How Nvidia Shaped the Neocloud Market (19:08) Why Cerebras Has Struggled (24:08) The New Wave of Chip Startups (26:01) Financing Non-Nvidia Chips (32:13) Inference Beyond Nvidia (35:02) Post-Training as a Service (37:16) Can AI Design Better Chips? (43:00) How Close Is China? (46:31) What Happens to the Neoclouds? (49:38) Is Inference a Commodity? (52:14) Why Inference Reliability Is So Hard (54:54) Can Compute Trade Like Oil? (59:56) Quickfire &#160; Jacob is an AI investor at Redpoint Ventures. He's led Redpoint's investments in companies like Abridge, Physical Intelligence &#38; Legora. Follow Jacob on Twitter (@jacobeffron). On Unsupervised Learning we probe the sharpest minds in AI in search for the truth about what's real today, what will be real in the future and what it all means for businesses and the world. If you're a builder, researcher or investor navigating the AI world, this podcast will help you deconstruct and understand the most important breakthroughs and see a clearer picture of reality. Subscribe to this show to stay up to date on our latest episodes."
     },
     {
       "source": "podcast",
       "name": "AI & I by Every",
-      "title": "Jev’s Cofounder Doesn’t Hold Back on Modern AI",
-      "guid": "flightcast:01M9ZQ1AJGMSXBVNVRBX0NQ057",
+      "title": "Is AI a Bubble? A VC and a Hedge Fund CEO Weigh In",
+      "guid": "flightcast:01M9B9FC696D85JJPWTMWJDJBH",
       "url": "https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL",
-      "publishedAt": "2026-12-16T16:54:47.000Z",
-      "description": "Subscribe to Every (free for 14 days): https://every.to/podcast-every-offer?utm_source=podcast&amp;utm_campaign=bau&amp;utm_content=every-261217-the-every-podcast-ep428-shownotes Why would someone who helped build ChatGPT leave OpenAI to build something completely different? On this week’s episode of The Every Podcast , Dan Shipper sits down with Diogo Almeida , an early researcher in reinforcement learning from human feedback (RLHF) and the cofounder and CEO of TypeSafe AI, the company behind Jev. Almeida explains why training models to please people can make them worse at making decisions.&nbsp; They also discuss what it would take to trust AI to run without human oversight and why Almeida is more optimistic than he once was about AI delivering on its economic promise. Lovable lets your team build the tools it actually needs, on top of the systems you already use. Start at https://lovable.dev Links to resources mentioned in the episode: Diogo Almeida: https://x.com/CompleteSkeptic TypeSafe AI: https://typesafe.ai/ Jev: https://jevai.net/ Every's Mini-Vibe Check, \"TypeSafe's Jev Judged Everything I've Written in 0.7 Seconds\": https://every.to/vibe-check/mini-vibe-check-typesafe-s-jev-judged-everything-i-ve-written-in-0-7-seconds InstructGPT paper, \"Training language models to follow instructions with human feedback\": https://arxiv.org/abs/2203.02155"
+      "publishedAt": "2026-12-09T17:00:24.000Z",
+      "description": "Subscribe to Every (free for 14 days): https://every.to/youtube-every-offer?utm_source=youtube&amp;utm_campaign=thesis2027&amp;utm_content=thesistalkisitpricedin What has to be true for today’s AI valuations to make sense? At Thesis: 2027, Sequoia Capital’s Lauren Reeder and Walleye Capital CEO and CIO Will England join Every’s Natalia Quintero to debate whether we're in a bubble, how far AI’s coding breakthroughs can carry over to the physical world, and where the returns on the AI buildout might come from. Thesis: 2027 is made possible by our founding partners, Lovable and Notion. Lovable is the fastest way to turn ideas into software people love: https://link.lovable.dev/every Notion is the collaborative AI workspace where teams and agents work side by side: http://ntn.so/thesis"
     }
   ],
   "stats": {
-    "podcastEpisodes": 4
+    "podcastEpisodes": 3
   }
 }
