@@ -1,18 +1,8 @@
 {
-  "generatedAt": "2026-12-20T11:50:56.396Z",
+  "generatedAt": "2026-12-21T14:41:51.921Z",
   "lookbackHours": 336,
-  "podcasts": [
-    {
-      "source": "podcast",
-      "name": "Latent Space",
-      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
-      "guid": "01a26192-840d-73c7-8c7e-fd4b60dacb16",
-      "url": "https://latent.space/p/lovable",
-      "publishedAt": "2026-12-10T21:51:50.000Z",
-      "description": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian Hedin how his team picks a winner. For someone building a business on Lovable, the test might be whether a customer actually pays. That takes a little longer than running TypeScript. One problem Fabian’s team could test immediately was how much memory each preview used. An engineer proposed rewriting Vite in Rust. Fabian’s first reaction was to open the Vite source code and tell him to hold on. A week later, the engineer had a working version. Watch the annotated episode on YouTube for the diagrams from Fabian’s talk and a look at Orange Juice . In the episode Why Lovable’s first multi-agent system made the product worse Forking the computer along with the agent How Drafts lets you try several directions at once Why AI-generated apps look alike When one credit per message lost Lovable money What it would take for an agent to incorporate a company Thanks to Deepgram for sponsoring this episode."
-    }
-  ],
+  "podcasts": [],
   "stats": {
-    "podcastEpisodes": 1
+    "podcastEpisodes": 0
   }
 }
