@@ -1,20 +1,6 @@
 {
   "seenTweets": {},
   "seenVideos": {
-    "01a2835b-59cc-71fb-b937-bf1c3a7c9c7c": 1797596289770,
-    "47be3e7c-bcd9-42cc-bbb3-0c53c64baaaa": 1797596290085,
-    "flightcast:01M9B9FC696D85JJPWTMWJDJBH": 1797596290396,
-    "https://www.youtube.com/shorts/3i8Q4LBHkAg": 1797596291240,
-    "https://www.youtube.com/watch?v=GjAMvuopeD8": 1797596291240,
-    "https://www.youtube.com/watch?v=sidhB8k1VpY": 1797596291657,
-    "https://www.youtube.com/shorts/CR4MOUXvRtk": 1797596291967,
-    "https://www.youtube.com/shorts/rxECm2jNwnY": 1797596291967,
-    "https://www.youtube.com/watch?v=U1mH5TvJCYc": 1797596292278,
-    "https://www.youtube.com/shorts/ExxkQOIYCog": 1797596292649,
-    "https://www.youtube.com/shorts/OTIYEyBadGA": 1797596292649,
-    "https://www.youtube.com/shorts/ZzToe-sTCfM": 1797596293092,
-    "https://www.youtube.com/watch?v=gBC-criu8MI": 1797596293470,
-    "https://www.youtube.com/watch?v=jV-f2vT_3SA": 1797596293470,
     "01a2890c-6139-7204-a422-e9326d03a2f4": 1797680614822,
     "9f4e991a-f453-11f1-870a-5fa37c4fd105": 1797680615058,
     "664241e5-5137-4306-9d54-a794ceb0a546": 1797680615280,
@@ -82,7 +68,21 @@
     "https://www.youtube.com/shorts/L_feAG5B7w8": 1798119143448,
     "https://www.youtube.com/shorts/lZ-w9uynWHY": 1798119143835,
     "https://www.youtube.com/shorts/ldaqDgj07Gg": 1798119144480,
-    "https://www.youtube.com/watch?v=ccQQoUnWYCI": 1798119144480
+    "https://www.youtube.com/watch?v=ccQQoUnWYCI": 1798119144480,
+    "01a2a96e-0c78-73ba-b8ea-09837f002c14": 1798205002836,
+    "01a281bc-e138-7f24-b085-d6ef0c4963a5": 1798205002836,
+    "e99086a2-f9bf-11f1-a9e9-f3ff43f922e4": 1798205003106,
+    "9ef83774-02fa-4678-a61c-fff9dc88f6e3": 1798205003334,
+    "flightcast:01M9ZQ1AJGMSXBVNVRBX0NQ057": 1798205004220,
+    "https://www.youtube.com/watch?v=GBQ8RnqxIs0": 1798205004591,
+    "https://www.youtube.com/shorts/o5Sg1fEvl2w": 1798205005684,
+    "https://www.youtube.com/shorts/H3HEZT3QrFQ": 1798205006171,
+    "https://www.youtube.com/shorts/_eJkZyTyxyQ": 1798205006171,
+    "https://www.youtube.com/shorts/vxlhv0Y9NG8": 1798205006480,
+    "https://www.youtube.com/shorts/ZeNdkPHj-oo": 1798205006789,
+    "https://www.youtube.com/shorts/4KzwpZq2qr8": 1798205006789,
+    "https://www.youtube.com/shorts/c17uD4N__JA": 1798205007097,
+    "https://www.youtube.com/shorts/yVukMxC77w8": 1798205007404
   },
   "seenArticles": {}
 }
