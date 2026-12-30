@@ -1,8 +1,36 @@
 {
-  "generatedAt": "2026-12-29T14:46:19.352Z",
+  "generatedAt": "2026-12-30T13:54:27.505Z",
   "lookbackHours": 336,
-  "podcasts": [],
+  "podcasts": [
+    {
+      "source": "podcast",
+      "name": "Latent Space",
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "guid": "01a2c1c0-c9e7-7d68-8ce3-961d751cd86e",
+      "url": "https://latent.space/p/dailygram",
+      "publishedAt": "2026-12-29T21:57:06.000Z",
+      "description": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, built a voice benchmark around the AI Engineer World’s Fair concierge. His target is a first answer token within 1.5 seconds at the 95th percentile. Some of the most accurate models miss it. And the caller still has to wait for the first word of audio. Three moments to listen for 31:48 Which model would you pick if you sorted the leaderboard by time to first answer? 46:00 A coding agent can pause to compact its context. What happens if you stop a phone call mid-sentence? 1:07:24 An ambulance passes. The transcript looks fine. Did the caller hear the answer? Kwindla’s benchmark · His AI Engineer talk · Daily’s announcement In the intro, watch Skydive play 2048 and revisit our DevDay conversation with Ari Weinstein . Our sponsor · GiveDirectly sends cash directly to people living in poverty. Chapters 00:00 Skydive plays 2048 02:30 Ari Weinstein at DevDay 03:45 Kwindla’s demos 05:42 GiveDirectly 06:32 Why people bet against video calls 07:27 Daily joins Deepgram 11:06 What a global network buys you 14:44 Customer support finds a use for voice 19:44 How long can a caller wait? 22:15 Building a conversation in Pipecat 25:54 Why GPT-4.1 stuck around 27:43 Speech-to-speech versus a pipeline 31:48 The AI Engineer concierge benchmark 37:12 What disappears from a transcript? 40:50 Two founders from the same YC batch 43:47 What the early web got right 46:00 Why voice agents can’t stop to compact 47:04 Kwindla’s five software primitives 50:55 When a simulated caller gets it wrong 55:13 The Newton, the PalmPilot and the iPhone 57:49 How to train for interruptions 1:06:23 Getting the first sentence out 1:07:24 An ambulance goes by mid-call 1:11:20 Inside Apriel Voice 1:13:12 An independent Pipecat Foundation"
+    },
+    {
+      "source": "podcast",
+      "name": "Latent Space",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "guid": "01a298e4-0569-7497-a487-d4a00115cc84",
+      "url": "https://latent.space/p/yc-ai",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "description": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed YC itself and what that means for the next generation of founders. Watch the full conversation on YouTube. In this episode Why YC’s codebase blew past 4 million lines How Bookface evolved into a suite of software for founders Most YC partners are writing code again YC becoming an early customer of its own startups Building AI avatars of YC partners GPU access for YC startups and data centers in space How founders can go from zero to $2M ARR during a YC batch Why founders can now pivot several times in one batch Hard tech’s growing share of YC startups Chapters 0:00 Cold open 0:48 Introducing Jared Friedman 1:45 The viral YC codebase chart 4:49 How YC built its internal software 6:03 Inside Bookface 12:43 Software tools for founders 17:28 YC partners writing code 20:57 YC as a customer 24:38 AI avatars of YC partners 36:37 GPU access 43:19 StarCloud 46:10 AI-native startup batches 49:11 Faster pivots 57:48 Agent Phone 1:01:46 Hard tech’s rise Jared Friedman · Y Combinator"
+    },
+    {
+      "source": "podcast",
+      "name": "No Priors",
+      "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+      "guid": "48a0b2ba-fd90-11f1-bf7a-432fe7120438",
+      "url": "https://www.youtube.com/@NoPriorsPodcast",
+      "publishedAt": "2026-12-22T11:00:00.000Z",
+      "description": "NVIDIA’s next chapter could reshape not just AI, but America’s economy, national security, and the future of the company itself. In this special episode of No Priors, Sarah Guo and Gavin Baker are joined by Jensen Huang, Founder, President and CEO of NVIDIA to speak about his return to leadership, NVIDIA’s next chapter, and what it will take for America to win the AI race.&nbsp; Jensen explains why AI is an industrial revolution, not just a technology shift, and why America needs to lead across the entire AI stack, from chips and data centers to models, energy, and manufacturing. He discusses NVIDIA’s plans to retain ownership of its computing infrastructure throughout the supply chain, how this could create one of the world’s largest recurring revenue businesses, and the critical steps NVIDIA is taking for national security. They also talk about why open-source models are essential for cybersecurity, and how specialized AI could help every American company become an intelligence company. Finally, Jensen explains NVIDIA’s management team, its approach to succession planning, and his own personal lessons.&nbsp;&nbsp; Sign up for new podcasts every week. Email feedback to show@no-priors.com Follow us on Twitter: @NoPriorsPod | @Saranormous | @GavinSBaker | @JensenHuang | @nvidia Chapters: 00:00 - Jensen Huang Introduction 00:45 - Jensen's Return and Personal Reflections 02:05 - Winning the AI Race 04:10 - AI and Reshaping of the Economy&nbsp; 06:10 - NVIDIA and American National Security 08:15 - A New Business Model&nbsp; 11:13 - NVIDIA as a Critical Infrastructure Company 12:48 - Rebuilding Trust and Compliance 17:30 - Open Source and AI Cybersecurity 19:51 - NVIDIA's Open Source Strategy 22:06 - Building Specialized Intelligence 23:30 - NVIDIA's Leadership Architecture 27:30 - Succession Planning and the Next CEO 32:20 - How NVIDIA's 60-Person Management Team Works 34:45 - Empowerment Through Transparency 36:37 - Jensen's Next Chapter and NVIDIA's Future 39:16 - Conclusion ]]>"
+    }
+  ],
   "stats": {
-    "podcastEpisodes": 0
+    "podcastEpisodes": 3
   }
 }
