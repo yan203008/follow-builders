@@ -1,27 +1,18 @@
 {
-  "generatedAt": "2027-01-01T14:44:35.700Z",
+  "generatedAt": "2027-01-02T13:18:21.874Z",
   "lookbackHours": 336,
   "podcasts": [
     {
       "source": "podcast",
       "name": "Latent Space",
-      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
-      "guid": "01a2ce05-ad66-7654-ad6a-6dc07f7b4612",
-      "url": "https://latent.space/p/2026-recap",
-      "publishedAt": "2026-12-31T21:37:40.000Z",
-      "description": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) turns the tables on me. Could I do it again with a job title, a conference and a $40K domain? Watch the full episode or jump to the 2026 recap . Show notes · Creating luck 00:00 Our 2026 finale 01:47 Thanks to our sponsor GiveDirectly . Juliano and the $116 he set aside for his father’s tombstone 02:51 The full Pragmatic Engineer interview 03:05 The Coding Career Handbook , The Tech Resume Inside Out and a rubber duck 03:33 Learn in Public and the React TypeScript Cheatsheets 04:15 How to Create Luck 05:03 Four kinds of luck, from blind to magnetic 06:44 My React Suspense write-up and Pick Up What They Put Down How a job gets a name We planned a demo night for 15–20 people. Two hundred signed up. What would they put on their résumés? 07:54 Betting $40K on ai.engineer 09:27 The hackathon and our call for demos 10:45 The Rise of the AI Engineer with input from Sarah Guo and Alessio 13:24 I borrowed the title from Maxime Beauchemin’s The Rise of the Data Engineer 15:11 Can you make a field happen? Our first Summit 16:06 What we stole fro"
-    },
-    {
-      "source": "podcast",
-      "name": "AI & I by Every",
-      "title": "How Sahil Lavingia Built an IRS App With Claude",
-      "guid": "flightcast:01MA51MA3AWSEDE2M8QFGPVQAF",
-      "url": "https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL",
-      "publishedAt": "2026-12-23T14:00:00.000Z",
-      "description": "Subscribe to Every (free for 14 days): https://every.to/youtube-every-offer?utm_source=youtube&amp;utm_campaign=thesis2027&amp;utm_content=thesistalklessonsfromirs What happens when AI-assisted development meets government software? At Thesis: 2027, Gumroad founder and IRS IT specialist Sahil Lavingia joins Every COO Brandon Gell to discuss building an IRS mobile app, working inside a large institution, and moving things forward by showing people what you’ve made. Thesis: 2027 is made possible by our founding partners, Lovable and Notion. Lovable is the fastest way to turn ideas into software people love: https://link.lovable.dev/every Notion is the collaborative AI workspace where teams and agents work side by side: http://ntn.so/thesis Timestamps: 0:00 Introduction 2:18 Why Sahil always wanted to work for the government 4:46 Running Gumroad at $100 million a year with one and a half people 5:43 Building software for America’s accounts receivable 8:20 Why government software lags behind the private sector 12:27 Zeno’s paradox and how shipping faster makes impossible projects possible 14:56 How one engineer and Claude rebuilt the IRS mobile app 20:36 Why AI made coding boring—and why the IRS is Sahil’s Mount Kilimanjaro 24:56 How AI makes navigating government bureaucracy easier 28:43 Sahil’s playbook for shipping inside large organizations"
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "guid": "01a2a96e-0c78-73ba-b8ea-09837f002c14",
+      "url": "https://latent.space/p/greptile",
+      "publishedAt": "2026-12-24T19:22:22.000Z",
+      "description": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to see Daksh’s slides, the review comments and Greptile’s flash mob at AI Engineer World’s Fair. We sat down with Daksh Gupta (@dakshgup) , cofounder and CEO of Greptile , to ask which changes he’d let through today. His answer depends a lot on whether the diff touches billing. The first review bot was a customer project In the summer of 2024, a developer at a London medtech company used Greptile’s API to review PRs. By the end of the year, review bots accounted for most of the API usage. Then customers started wiring the reviewer back into their coding agents. Greptile would flag a bug, the agent would push a fix, and Greptile would check again. After watching customers build that loop, the team shipped it as Grep Loop . What does a bad comment cost? A human can roll their eyes at a nitpick and move on. An agent might dutifully rewrite working code. That changes how you’d score a reviewer. Precision. How many of those suggestions were worth acting on? Recall. If you turn down reasoning to get an $8 review down to 50 cents, which bugs slip through? Independence. Will a second agent catch the mistake the first one made? Since we recorded, Greptile released v6 . On its own Validation Bench , Greptile reports that the $1 Base review caught 69.8% of severe and critical bugs. We cover the new numbers in the intro. Further reading · How to Build a Code Review Agent · Greptile’s $50M Series B · How to Kill the Code Review Thanks to our sponsor GiveDirectly , which sends cash directly to families living in poverty so they can decide how to use it. Chapters 00:00 Cold open 00:44 Greptile v6 and Validation Bench 02:25 GiveDirectly · sponsor 03:57 Daksh Gupta on validating code 05:23 Independent review 08:11 Precision & cost 10:28 What counts as a bug? 12:01 The first prototype 14:36 The customer pivot 18:14 Finding pull 22:48 Benchmark’s bet 27:57 Picking a winner 32:29 The agent rewrite 37:40 Codebase context 40:44 A semantic cache 44:08 Tools for agents 46:20 Build vs. buy 49:39 Measuring quality 53:06 Competing with labs 55:43 Buying inf"
     }
   ],
   "stats": {
-    "podcastEpisodes": 2
+    "podcastEpisodes": 1
   }
 }
